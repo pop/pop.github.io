@@ -25,3 +25,5 @@ They were put in a shit situation and fought like hell to get out.
 
 And what did they leave in their wake?
 A bunch of dust and rubble for the people whose land they were invading to pick up and put back together.
+
+Anyway great vibe super fun watch, I enjoyed it.
