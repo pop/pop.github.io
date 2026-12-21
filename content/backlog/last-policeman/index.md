@@ -33,4 +33,4 @@ It's not immigrants, or AI, or Iran, or climate change that's causing my life to
 
 So the world isn't ending, it's just changing.
 And if it can change one way, we can change it the other way.
-It's not like the sky is falling, we've got all the time in the world... let's make it count.
+It's not like the sky is falling, we've got all the time in the world... let's make tomorrow better than today.
